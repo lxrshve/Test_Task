@@ -1,0 +1,11 @@
+/Users/aleksejersov/Desktop/test_ya/build/CMakeFiles/test.dir
+/Users/aleksejersov/Desktop/test_ya/build/CMakeFiles/edit_cache.dir
+/Users/aleksejersov/Desktop/test_ya/build/CMakeFiles/rebuild_cache.dir
+/Users/aleksejersov/Desktop/test_ya/build/bin/CMakeFiles/test_task.dir
+/Users/aleksejersov/Desktop/test_ya/build/bin/CMakeFiles/test.dir
+/Users/aleksejersov/Desktop/test_ya/build/bin/CMakeFiles/edit_cache.dir
+/Users/aleksejersov/Desktop/test_ya/build/bin/CMakeFiles/rebuild_cache.dir
+/Users/aleksejersov/Desktop/test_ya/build/tests/CMakeFiles/processing-lib-tests.dir
+/Users/aleksejersov/Desktop/test_ya/build/tests/CMakeFiles/test.dir
+/Users/aleksejersov/Desktop/test_ya/build/tests/CMakeFiles/edit_cache.dir
+/Users/aleksejersov/Desktop/test_ya/build/tests/CMakeFiles/rebuild_cache.dir

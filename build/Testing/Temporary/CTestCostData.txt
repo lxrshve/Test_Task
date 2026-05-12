@@ -1,0 +1,7 @@
+TapeSortTest.LentaBasicReadWrite 4 0.0931937
+TapeSortTest.SortEmptyFile 4 0.000914261
+TapeSortTest.SortAlreadySorted 3 0.00132665
+TapeSortTest.SortReverse 3 0.00126401
+TapeSortTest.SortDuplicates 3 0.001206
+TapeSortTest.SortCascadeMerge 2 0.00624177
+---

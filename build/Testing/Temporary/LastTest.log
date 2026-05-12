@@ -1,0 +1,165 @@
+Start testing: May 12 03:00 MSK
+----------------------------------------------------------
+1/6 Testing: TapeSortTest.LentaBasicReadWrite
+1/6 Test: TapeSortTest.LentaBasicReadWrite
+Command: "/Users/aleksejersov/Desktop/test_ya/build/processing-lib-tests" "--gtest_filter=TapeSortTest.LentaBasicReadWrite" "--gtest_also_run_disabled_tests"
+Directory: /Users/aleksejersov/Desktop/test_ya/build/tests
+"TapeSortTest.LentaBasicReadWrite" start time: May 12 03:00 MSK
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TapeSortTest.LentaBasicReadWrite
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TapeSortTest
+[ RUN      ] TapeSortTest.LentaBasicReadWrite
+[       OK ] TapeSortTest.LentaBasicReadWrite (0 ms)
+[----------] 1 test from TapeSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.37 sec
+----------------------------------------------------------
+Test Passed.
+"TapeSortTest.LentaBasicReadWrite" end time: May 12 03:00 MSK
+"TapeSortTest.LentaBasicReadWrite" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: TapeSortTest.SortEmptyFile
+2/6 Test: TapeSortTest.SortEmptyFile
+Command: "/Users/aleksejersov/Desktop/test_ya/build/processing-lib-tests" "--gtest_filter=TapeSortTest.SortEmptyFile" "--gtest_also_run_disabled_tests"
+Directory: /Users/aleksejersov/Desktop/test_ya/build/tests
+"TapeSortTest.SortEmptyFile" start time: May 12 03:00 MSK
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TapeSortTest.SortEmptyFile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TapeSortTest
+[ RUN      ] TapeSortTest.SortEmptyFile
+[       OK ] TapeSortTest.SortEmptyFile (0 ms)
+[----------] 1 test from TapeSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TapeSortTest.SortEmptyFile" end time: May 12 03:00 MSK
+"TapeSortTest.SortEmptyFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: TapeSortTest.SortAlreadySorted
+3/6 Test: TapeSortTest.SortAlreadySorted
+Command: "/Users/aleksejersov/Desktop/test_ya/build/processing-lib-tests" "--gtest_filter=TapeSortTest.SortAlreadySorted" "--gtest_also_run_disabled_tests"
+Directory: /Users/aleksejersov/Desktop/test_ya/build/tests
+"TapeSortTest.SortAlreadySorted" start time: May 12 03:00 MSK
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TapeSortTest.SortAlreadySorted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TapeSortTest
+[ RUN      ] TapeSortTest.SortAlreadySorted
+[       OK ] TapeSortTest.SortAlreadySorted (1 ms)
+[----------] 1 test from TapeSortTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TapeSortTest.SortAlreadySorted" end time: May 12 03:00 MSK
+"TapeSortTest.SortAlreadySorted" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: TapeSortTest.SortReverse
+4/6 Test: TapeSortTest.SortReverse
+Command: "/Users/aleksejersov/Desktop/test_ya/build/processing-lib-tests" "--gtest_filter=TapeSortTest.SortReverse" "--gtest_also_run_disabled_tests"
+Directory: /Users/aleksejersov/Desktop/test_ya/build/tests
+"TapeSortTest.SortReverse" start time: May 12 03:00 MSK
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TapeSortTest.SortReverse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TapeSortTest
+[ RUN      ] TapeSortTest.SortReverse
+[       OK ] TapeSortTest.SortReverse (1 ms)
+[----------] 1 test from TapeSortTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TapeSortTest.SortReverse" end time: May 12 03:00 MSK
+"TapeSortTest.SortReverse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: TapeSortTest.SortDuplicates
+5/6 Test: TapeSortTest.SortDuplicates
+Command: "/Users/aleksejersov/Desktop/test_ya/build/processing-lib-tests" "--gtest_filter=TapeSortTest.SortDuplicates" "--gtest_also_run_disabled_tests"
+Directory: /Users/aleksejersov/Desktop/test_ya/build/tests
+"TapeSortTest.SortDuplicates" start time: May 12 03:00 MSK
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TapeSortTest.SortDuplicates
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TapeSortTest
+[ RUN      ] TapeSortTest.SortDuplicates
+[       OK ] TapeSortTest.SortDuplicates (0 ms)
+[----------] 1 test from TapeSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TapeSortTest.SortDuplicates" end time: May 12 03:00 MSK
+"TapeSortTest.SortDuplicates" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: TapeSortTest.SortCascadeMerge
+6/6 Test: TapeSortTest.SortCascadeMerge
+Command: "/Users/aleksejersov/Desktop/test_ya/build/processing-lib-tests" "--gtest_filter=TapeSortTest.SortCascadeMerge" "--gtest_also_run_disabled_tests"
+Directory: /Users/aleksejersov/Desktop/test_ya/build/tests
+"TapeSortTest.SortCascadeMerge" start time: May 12 03:00 MSK
+Output:
+----------------------------------------------------------
+Running main() from /private/tmp/googletest-20250808-4780-aa0gxy/googletest-1.17.0/googletest/src/gtest_main.cc
+Note: Google Test filter = TapeSortTest.SortCascadeMerge
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TapeSortTest
+[ RUN      ] TapeSortTest.SortCascadeMerge
+[       OK ] TapeSortTest.SortCascadeMerge (9 ms)
+[----------] 1 test from TapeSortTest (9 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (10 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TapeSortTest.SortCascadeMerge" end time: May 12 03:00 MSK
+"TapeSortTest.SortCascadeMerge" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 12 03:00 MSK
