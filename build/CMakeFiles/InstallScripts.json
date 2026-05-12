@@ -1,9 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/Users/aleksejersov/Desktop/test_ya/build/cmake_install.cmake",
-		"/Users/aleksejersov/Desktop/test_ya/build/bin/cmake_install.cmake",
-		"/Users/aleksejersov/Desktop/test_ya/build/tests/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
