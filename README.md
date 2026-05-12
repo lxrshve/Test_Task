@@ -49,15 +49,13 @@ cd build && ctest
 
 Программа настроена на работу с папкой `lib/` как с рабочей директорией для лент. Имена файлов, передаваемые в аргументах, будут автоматически искаться или создаваться внутри этой папки.
 
-Находясь в папке `build`, используйте следующую команду для запуска сортировки:
 
-```bash
-./test_task in.bin out.bin
-```
+build/test_task in.bin out.bin           
+
 
 **Полный синтаксис команды:**
 ```bash
-./test_task <in_file> <out_file> [M_memory_limit] [config_file]
+build/test_task <in_file> <out_file> [M_memory_limit] [config_file]
 ```
 * `<in_file>` — Имя входного бинарного файла. *Пример: in.bin*
 * `<out_file>` — Имя выходного файла. *Пример: out.bin*
